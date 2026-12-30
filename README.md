@@ -357,9 +357,3 @@ Planned enhancements for the project:
 - Enterprise data governance concepts
 
 ---
-
-## 🛡️ License
-
-This project is licensed under the [MIT License](LICENSE). You are free to use, modify, and share this project with proper attribution.
-
----
