@@ -358,28 +358,6 @@ Planned enhancements for the project:
 
 ---
 
-## 🌟 About Me
-
-Hi there! I'm **Kaustubh Sutar**, a data enthusiast and aspiring **Data Analyst & Data Engineer** skilled in **Power BI, SQL, Python, Excel, PySpark, and Databricks**. I enjoy building scalable data pipelines, analyzing datasets, and creating dashboards that transform raw data into actionable business insights.
-
-I also have growing interests in **Data Engineering, Machine Learning, and AI**, continuously exploring modern technologies to expand my analytical and engineering capabilities.
-Let's stay in touch! Feel free to connect with me on the following platforms:
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kaustubh-sutar-814134340/)
-
----
-
-## ⭐ Support This Project
-
-If you found this project insightful:
-
-- ⭐ Star the repository
-- 🍴 Fork the project
-- 📢 Share it with others
-- 💼 Connect for collaborations
-
----
-
 ## 🛡️ License
 
 This project is licensed under the [MIT License](LICENSE). You are free to use, modify, and share this project with proper attribution.
